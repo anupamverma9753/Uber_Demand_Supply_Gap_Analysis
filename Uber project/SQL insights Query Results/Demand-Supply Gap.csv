@@ -1,0 +1,11 @@
+"time_slot","pickup_point","demand","supply","gap"
+Evening Rush,Airport             ,1800,373,1427
+Morning Rush,City                ,1677,472,1205
+Afternoon,City                ,746,395,351
+Early Morning,City                ,325,111,214
+Afternoon,Airport             ,478,327,151
+Early Morning,Airport             ,253,103,150
+Late Night,Airport             ,281,142,139
+Evening Rush,City                ,542,411,131
+Late Night,City                ,217,115,102
+Morning Rush,Airport             ,426,382,44
